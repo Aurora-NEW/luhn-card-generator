@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__grokmcp__web_fetch",
+      "mcp__grokmcp__web_search",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm init -y)",
+      "Bash(npm install:*)",
+      "Bash(npm run build)",
+      "Bash(npm run dev)",
+      "Bash(lsof:*)",
+      "Bash(ss:*)",
+      "Bash(taskkill:*)",
+      "Bash(npx next dev:*)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
